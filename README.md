@@ -58,31 +58,31 @@ I don't only compete, I run contests. In 2023 I was **Judging Director of the DI
 
 ## Things I build
 
-Every card links to the real repo, and Tetris links to a version you can play right now. Brain MRI is a private research repo, so that card doesn't link anywhere yet.
+Every card links to the real repo, and Tetris links to a version you can play right now.
 
 <table>
 <tr>
 <td width="50%"><a href="https://mahir-hs.github.io/notif-guardian/"><img src="assets/cards/notif-guardian.svg" alt="notif-guardian, Kotlin: fixes delayed push notifications on Xiaomi HyperOS" width="100%" /></a></td>
+<td width="50%"><a href="https://mahir-hs.github.io/call-recorder/"><img src="assets/cards/call-recorder.svg" alt="Open Call Recorder, Kotlin: open-source Android app that records phone, WhatsApp and Messenger calls" width="100%" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://mahir-hs.github.io/Tetris/"><img src="assets/cards/tetris.svg" alt="Tetris in Go with a WebAssembly build playable in the browser" width="100%" /></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://mahir-hs.github.io/lamplore/"><img src="assets/cards/lamplore.svg" alt="Lamplore, Kotlin: Android app for calm listening with 22,000 audiobooks, podcasts and bedtime stories" width="100%" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://mahir-hs.github.io/Yomi/"><img src="assets/cards/yomi.svg" alt="Yomi, Kotlin: manga reader and anime player built on Aniyomi and Mihon" width="100%" /></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://mahir-hs.github.io/inkdelta/"><img src="assets/cards/inkdelta.svg" alt="Inkdelta, Rust and TypeScript: desktop app that redlines every version of a Word document from Git history" width="100%" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/mahir-hs/ParcelTrack"><img src="assets/cards/parceltrack.svg" alt="ParcelTrack, C#: event-driven parcel tracking microservices" width="100%" /></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/mahir-hs/GPS-Tracking"><img src="assets/cards/gps.svg" alt="GPS-Tracking, Go: backend for 1,000+ devices over MQTT" width="100%" /></a></td>
+</tr>
+<tr>
 <td width="50%"><a href="https://github.com/mahir-hs/db-migrator"><img src="assets/cards/db-migrator.svg" alt="db-migrator, Python: MSSQL to PostgreSQL migration tool" width="100%" /></a></td>
-</tr>
-<tr>
 <td width="50%"><a href="https://github.com/mahir-hs/EMS"><img src="assets/cards/ems.svg" alt="EMS, C#: .NET 9 and Angular 18 over three databases" width="100%" /></a></td>
-<td width="50%"><img src="assets/cards/brain-mri.svg" alt="Brain MRI with graph neural networks: thesis, 98.78 percent accuracy over three seeds. Private repository." width="100%" /></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/mahir-hs/DRL-Bounded_Knapsack_problem"><img src="assets/cards/drl-knapsack.svg" alt="DRL Bounded Knapsack: thesis on deep reinforcement learning" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/mahir-hs/collab-note"><img src="assets/cards/collab-note.svg" alt="CollabNote, TypeScript: real-time collaborative text editor using operational transformation" width="100%" /></a></td>
 <td width="50%"><a href="https://github.com/mahir-hs/Story-Stream"><img src="assets/cards/story-stream.svg" alt="Story Stream, Python: publishing platform API with Elasticsearch search" width="100%" /></a></td>
 </tr>
 </table>

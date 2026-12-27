@@ -58,7 +58,7 @@ I don't only compete, I run contests. In 2023 I was **Judging Director of the DI
 
 ## Things I build
 
-Every card links to the real repo, and Tetris links to a version you can play right now.
+Every card links to the project's page or its repo. You can play Tetris and try CollabNote's sync engine right in the browser.
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ Every card links to the real repo, and Tetris links to a version you can play ri
 <td width="50%"><a href="https://mahir-hs.github.io/inkdelta/"><img src="assets/cards/inkdelta.svg" alt="Inkdelta, Rust and TypeScript: desktop app that redlines every version of a Word document from Git history" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/mahir-hs/ParcelTrack"><img src="assets/cards/parceltrack.svg" alt="ParcelTrack, C#: event-driven parcel tracking microservices" width="100%" /></a></td>
+<td width="50%"><a href="https://mahir-hs.github.io/collab-note/"><img src="assets/cards/collab-note.svg" alt="CollabNote, TypeScript: real-time collaborative text editor using operational transformation, with a live demo in the browser" width="100%" /></a></td>
 <td width="50%"><a href="https://github.com/mahir-hs/GPS-Tracking"><img src="assets/cards/gps.svg" alt="GPS-Tracking, Go: backend for 1,000+ devices over MQTT" width="100%" /></a></td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@ Every card links to the real repo, and Tetris links to a version you can play ri
 <td width="50%"><a href="https://github.com/mahir-hs/EMS"><img src="assets/cards/ems.svg" alt="EMS, C#: .NET 9 and Angular 18 over three databases" width="100%" /></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/mahir-hs/collab-note"><img src="assets/cards/collab-note.svg" alt="CollabNote, TypeScript: real-time collaborative text editor using operational transformation" width="100%" /></a></td>
+<td width="50%"><a href="https://github.com/mahir-hs/ParcelTrack"><img src="assets/cards/parceltrack.svg" alt="ParcelTrack, C#: event-driven parcel tracking microservices" width="100%" /></a></td>
 <td width="50%"><a href="https://github.com/mahir-hs/Story-Stream"><img src="assets/cards/story-stream.svg" alt="Story Stream, Python: publishing platform API with Elasticsearch search" width="100%" /></a></td>
 </tr>
 </table>
